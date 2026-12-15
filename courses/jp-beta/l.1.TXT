@@ -1,0 +1,16 @@
+title="Хирагана"
+questions=2
+
+question1="は"
+answer1=answer1.1
+answer1.1="ha"
+answer1.2="hi"
+answer1.3="he"
+answer1.4="ho"
+
+question2="わ"
+answer2=answer2.1
+answer2.1="wa"
+answer2.2="re"
+answer2.3="mu"
+answer2.4="ko"
